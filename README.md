@@ -1,25 +1,25 @@
 # 🎄 Advent of Code
 
-*A little bit of code, a little bit of Christmas magic.*
+*A little logic for the holidays.*
 
-My collection of solutions to [Advent of Code](https://adventofcode.com/), an annual December programming challenge.
+Welcome to my little corner of [Advent of Code](https://adventofcode.com/) — a December tradition of solving puzzles, collecting stars, creative problem-solving, and a little bit of Christmas magic.
 
-Solving puzzles, collecting stars, and learning something new along the way. ❄️
+A little curiosity, a little patience, and a whole lot of Python. ☕
 
-## 🎁 2026
+## 🎁 2026 · A December adventure
 
-**Language:** Python
-
-| Day | Problem | Solution | Stars |
+| Day | Puzzle | Solution | Stars |
 | :---: | :--- | :---: | :---: |
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Code](2026/day01/) | ⭐⭐ |
 | 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Code](2026/day02/) | ⭐⭐ |
 | 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [Code](2026/day03/) | ⭐⭐ |
 
-## ☃️ A little note
+## 🧣 A little note
 
-Not necessarily the fastest or most elegant solutions — just a small collection of attempts, discoveries, and progress.
+Some solutions are clever, some are questionable, and some are held together by sheer determination.
+
+This is a little archive of learning, experimenting, and figuring things out along the way.
 
 ---
 
-*One puzzle at a time, one star at a time.* ✨
+Until the next puzzle. ❄️
