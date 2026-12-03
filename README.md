@@ -12,9 +12,9 @@ Solving puzzles, collecting stars, and learning something new along the way. ❄
 
 | Day | Problem | Solution | Stars |
 | :---: | :--- | :---: | :---: |
-| 01 | Dusty Shed | [https://adventofcode.com/](2026/day01/) | ⭐⭐ |
-| 02 | Fulminating Farmland | [https://adventofcode.com/](2026/day02/) | ⭐⭐ |
-| 03 | Foggy Forest | [https://adventofcode.com/](2026/day03/) | ⭐⭐ |
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Code](2026/day01/) | ⭐⭐ |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Code](2026/day02/) | ⭐⭐ |
+| 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [Code](2026/day03/) | ⭐⭐ |
 
 ## ☃️ A little note
 
